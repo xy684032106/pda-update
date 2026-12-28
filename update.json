@@ -1,8 +1,8 @@
 {
-  "version_code": 114,
-  "version_name": "3.01",
-  "notes": "检查更新升级为手动确认下载安装：发现新版并看完说明后，点「下载并安装」才下载，带进度；下载完成由系统安装器覆盖安装，不后台自动下载、不静默安装。",
+  "version_code": 115,
+  "version_name": "3.02",
+  "notes": "今日营业列出当天全部单据，不再只看汇总；点任意单据可查看收款拆分（现金/刷卡/混合）与商品明细、数量单价。",
   "url": "https://raw.githubusercontent.com/xy684032106/pda-update/main/pda-assistant-latest.apk",
-  "size": 3118096,
-  "md5": "95e1d80f779bca24c5f46f2509af27f5"
+  "size": 3122192,
+  "md5": "aaaf8c3e8a8aff13aa0bc0c1675e78ad"
 }
