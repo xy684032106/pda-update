@@ -1,8 +1,8 @@
 {
-  "version_code": 115,
-  "version_name": "3.02",
-  "notes": "今日营业列出当天全部单据，不再只看汇总；点任意单据可查看收款拆分（现金/刷卡/混合）与商品明细、数量单价。",
+  "version_code": 116,
+  "version_name": "3.03",
+  "notes": "修复应用内更新下载：补充私有目录不可写时的内部目录兜底、失败自动重试一次、支持跳转跟随；下载失败时会显示具体原因。",
   "url": "https://raw.githubusercontent.com/xy684032106/pda-update/main/pda-assistant-latest.apk",
   "size": 3122192,
-  "md5": "aaaf8c3e8a8aff13aa0bc0c1675e78ad"
+  "md5": "42821dfab1a2b963805bd015f905489d"
 }
