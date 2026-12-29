@@ -1,8 +1,8 @@
 {
-  "version_code": 117,
-  "version_name": "3.04",
-  "notes": "新增皮肤「高配液态玻璃」：半透明雾面卡片、玻璃按钮与输入框、细高光描边；跟随系统浅色/深色，手机夜间自动转深色时 App 跟着切换。查价、今日营业、单据详情、收款拆分等业务功能不变。",
+  "version_code": 118,
+  "version_name": "3.05",
+  "notes": "修应用内更新下载：下载改为后台线程，不再报 NetworkOnMainThreadException。含 v3.04「高配液态玻璃」皮肤（半透明雾面卡片、玻璃控件、跟随系统浅色/深色）。查价、今日营业、单据详情、收款拆分等业务功能不变。",
   "url": "https://raw.githubusercontent.com/xy684032106/pda-update/main/pda-assistant-latest.apk",
   "size": 3122192,
-  "md5": "4012cb1094f963d70323a69ff54837c6"
+  "md5": "ceb38ddab72d5d93f7983441d1d81fde"
 }
