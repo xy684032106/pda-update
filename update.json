@@ -1,8 +1,8 @@
 {
-  "version_code": 118,
-  "version_name": "3.05",
-  "notes": "修应用内更新下载：下载改为后台线程，不再报 NetworkOnMainThreadException。含 v3.04「高配液态玻璃」皮肤（半透明雾面卡片、玻璃控件、跟随系统浅色/深色）。查价、今日营业、单据详情、收款拆分等业务功能不变。",
+  "version_code": 119,
+  "version_name": "3.06",
+  "notes": "修切换皮肤崩溃：打开皮肤列表、选「高配液态玻璃」时数组越界闪退；已修正，选肤与浅色/深色切换均不再崩。含 v3.05 后台下载修复与液态玻璃皮肤。查价、今日营业、单据详情、收款拆分等业务功能不变。",
   "url": "https://raw.githubusercontent.com/xy684032106/pda-update/main/pda-assistant-latest.apk",
   "size": 3122192,
-  "md5": "ceb38ddab72d5d93f7983441d1d81fde"
+  "md5": "2f71c2fef84a4d45f865c733d2b1946e"
 }
